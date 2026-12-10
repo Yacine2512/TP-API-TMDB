@@ -41,6 +41,9 @@ Créer un environnement Postman avec les variables :
 | Shutter Island | 8.194/10 |
 | Titanic | 7.900/10 |
 
-## Auteur
+## Exercice 7 : Documentation Postman
 
-Yacine Brahimi
+La documentation de l'API TMDB a été générée
+et publiée avec Postman.
+
+[Consulter la documentation publique](https://documenter.getpostman.com/view/60818850/2sBYPy1Wct)
