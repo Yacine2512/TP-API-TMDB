@@ -1,0 +1,43 @@
+$kind: http-request
+description: |-
+  ## Exercice 5 : Rechercher les films populaires actuels
+
+  **Objectif :** récupérer les 30 films les plus populaires sur TMDB.
+
+  **Méthode :** GET
+
+  **Endpoint :** `/movie/popular`
+
+  **Paramètres :**
+
+  - api_key : clé API TMDB.
+      
+  - language : fr-FR.
+      
+  - page : 1 ou 2.
+      
+
+  **Résultat obtenu :**
+
+  - Format : JSON.
+      
+  - Première page : 20 films.
+      
+  - Deuxième page : 20 films, dont 10 conservés.
+      
+  - Nombre total de films sélectionnés : 30.
+      
+  - Nombre total de résultats disponibles : 20001.
+      
+
+  **Analyse :** le film 2 Aile Arasında possède l'indice de popularité le plus élevé parmi les films récupérés, avec une valeur de 386.8582.
+
+  **Conclusion :** deux requêtes GET ont permis de récupérer les 30 premiers films populaires retournés par TMDB grâce au paramètre page.
+url: "{{base_url}}/movie/popular?api_key={{api_key}}&language=fr-FR&page=1"
+method: GET
+queryParams:
+  api_key: "{{api_key}}"
+  language: fr-FR
+  page: "1"
+examples: .resources/Exercice 5 - Films populaires - Page 1.resources/examples
+order: 6000

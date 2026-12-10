@@ -1,0 +1,132 @@
+$kind: http-example
+request:
+  url: "{{base_url}}/movie/597?api_key={{api_key}}&language=fr-FR"
+  method: GET
+  queryParams:
+    api_key: "{{api_key}}"
+    language: fr-FR
+response:
+  statusCode: 200
+  statusText: ""
+  headers:
+    :status: "200"
+    content-type: application/json;charset=utf-8
+    date: Thu, 10 Dec 2026 13:48:12 GMT
+    cache-control: public, max-age=4352
+    content-encoding: gzip
+    server: openresty
+    x-gateway-cache-status: HIT
+    etag: W/"134c2018798adae00de8b0d375fa52fe56865765ed94ddf08db9a0fc6f9314b9"
+    x-az: us-east-1b
+    x-task-id: 99506c9e2be64855bfbf6d2b365caeb6
+    x-cache: Miss from cloudfront
+    via: 1.1 58de458d35ecaeb7d5daad38180e1928.cloudfront.net (CloudFront)
+    x-amz-cf-pop: CDG54-P2
+    alt-svc: h3=":443"; ma=86400
+    x-amz-cf-id: gAb3UobmYtMjcsSKWRqrf-Nw1bOLqX2NzX4xNa28udIWNtWjsXwaGw==
+    vary: Origin
+  body:
+    type: json
+    content: |-
+      {
+        "adult": false,
+        "backdrop_path": "/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+        "belongs_to_collection": null,
+        "budget": 200000000,
+        "genres": [
+          {
+            "id": 18,
+            "name": "Drame"
+          },
+          {
+            "id": 10749,
+            "name": "Romance"
+          }
+        ],
+        "homepage": "https://www.20thcenturystudios.com.au/movies/titanic-25th-anniversary",
+        "id": 597,
+        "imdb_id": "tt0120338",
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_title": "Titanic",
+        "overview": "Southampton, 10 avril 1912. Le paquebot le plus grand et le plus moderne du monde, réputé pour son insubmersibilité, le « Titanic », appareille pour son premier voyage. Quatre jours plus tard, il heurte un iceberg. À son bord, un artiste pauvre et une grande bourgeoise tombent amoureux.",
+        "popularity": 37.4399,
+        "poster_path": "/vpsvHLkoeKUjceIMeNSqCp3xEyY.jpg",
+        "production_companies": [
+          {
+            "id": 4,
+            "logo_path": "/mMr8s78RBL5nzBzkvak9YtwjWQO.png",
+            "name": "Paramount Pictures",
+            "origin_country": "US"
+          },
+          {
+            "id": 25,
+            "logo_path": "/nM2MfoMqzJQRiSynsDabOtFKetD.png",
+            "name": "20th Century Fox",
+            "origin_country": "US"
+          },
+          {
+            "id": 574,
+            "logo_path": "/8wdmrfGcDx3TJxYiiDksLzAW4pB.png",
+            "name": "Lightstorm Entertainment",
+            "origin_country": "US"
+          },
+          {
+            "id": 236642,
+            "logo_path": null,
+            "name": "Baja Studios",
+            "origin_country": "MX"
+          }
+        ],
+        "production_countries": [
+          {
+            "iso_3166_1": "US",
+            "name": "United States"
+          }
+        ],
+        "release_date": "1997-12-18",
+        "revenue": 2264162353,
+        "runtime": 194,
+        "softcore": false,
+        "spoken_languages": [
+          {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+          },
+          {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "français"
+          },
+          {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+          },
+          {
+            "english_name": "Swedish",
+            "iso_639_1": "sv",
+            "name": "Svenska"
+          },
+          {
+            "english_name": "Italian",
+            "iso_639_1": "it",
+            "name": "Italiano"
+          },
+          {
+            "english_name": "Russian",
+            "iso_639_1": "ru",
+            "name": "русский"
+          }
+        ],
+        "status": "Released",
+        "tagline": "Rien sur cette terre ne saurait les séparer.",
+        "title": "Titanic",
+        "video": false,
+        "vote_average": 7.9,
+        "vote_count": 28229
+      }
+order: 1000

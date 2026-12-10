@@ -1,0 +1,117 @@
+$kind: http-example
+request:
+  url: "{{base_url}}/movie/11324?api_key={{api_key}}&language=fr-FR"
+  method: GET
+  queryParams:
+    api_key: "{{api_key}}"
+    language: fr-FR
+response:
+  statusCode: 200
+  statusText: ""
+  headers:
+    :status: "200"
+    content-type: application/json;charset=utf-8
+    date: Thu, 10 Dec 2026 13:48:29 GMT
+    cache-control: public, max-age=1428
+    content-encoding: gzip
+    server: openresty
+    x-gateway-cache-status: HIT
+    etag: W/"375612e99276b7d640d8d7a9af106b7f420c56e568b894b2db6e3a81e15b1b71"
+    x-az: us-east-1c
+    x-task-id: f3a0bc63ceb843228a9d024f7c1852d4
+    x-cache: Hit from cloudfront
+    via: 1.1 58de458d35ecaeb7d5daad38180e1928.cloudfront.net (CloudFront)
+    x-amz-cf-pop: CDG54-P2
+    alt-svc: h3=":443"; ma=86400
+    x-amz-cf-id: gthZgvEvVuXR_-wSBxEvLAp3BzbNSEkSw3Fm-hBncrPPq-MTl4A3hA==
+    age: "3"
+    vary: Origin
+  body:
+    type: json
+    content: |-
+      {
+        "adult": false,
+        "backdrop_path": "/rbZvGN1A1QyZuoKzhCw8QPmf2q0.jpg",
+        "belongs_to_collection": null,
+        "budget": 80000000,
+        "genres": [
+          {
+            "id": 18,
+            "name": "Drame"
+          },
+          {
+            "id": 53,
+            "name": "Thriller"
+          },
+          {
+            "id": 9648,
+            "name": "Mystère"
+          }
+        ],
+        "homepage": "",
+        "id": 11324,
+        "imdb_id": "tt1130884",
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_title": "Shutter Island",
+        "overview": "En 1954, le marshal Teddy Daniels et son coéquipier Chuck Aule sont envoyés enquêter sur l’île de Shutter Island, dans un hôpital psychiatrique où sont internés de dangereux criminels. L’une des patientes, Rachel Solando, a inexplicablement disparu. Comment la meurtrière a‐t‐elle pu sortir d’une cellule fermée de l’extérieur ? Le seul indice retrouvé dans la pièce est une feuille de papier sur laquelle on peut lire une suite de chiffres et de lettres sans signification apparente. Œuvre cohérente d’une malade, ou cryptogramme ?",
+        "popularity": 22.2537,
+        "poster_path": "/fQ0vGVTtxjCdAJnxwPZ88O3Wzrh.jpg",
+        "production_companies": [
+          {
+            "id": 4,
+            "logo_path": "/mMr8s78RBL5nzBzkvak9YtwjWQO.png",
+            "name": "Paramount Pictures",
+            "origin_country": "US"
+          },
+          {
+            "id": 11317,
+            "logo_path": "/hMboqqmeILXFeOJjuCsn3FvCIT3.png",
+            "name": "Phoenix Pictures",
+            "origin_country": "US"
+          },
+          {
+            "id": 23243,
+            "logo_path": "/cBPyrhXhGKzxUdL4Fkg801HZ4W.png",
+            "name": "Sikelia Productions",
+            "origin_country": "US"
+          },
+          {
+            "id": 562,
+            "logo_path": "/azANEzu3H3Kztzt63sdjvlzxhuB.png",
+            "name": "Appian Way",
+            "origin_country": "US"
+          }
+        ],
+        "production_countries": [
+          {
+            "iso_3166_1": "US",
+            "name": "United States"
+          }
+        ],
+        "release_date": "2010-02-14",
+        "revenue": 294804195,
+        "runtime": 138,
+        "softcore": false,
+        "spoken_languages": [
+          {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+          },
+          {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+          }
+        ],
+        "status": "Released",
+        "tagline": "Quelqu’un a disparu.",
+        "title": "Shutter Island",
+        "video": false,
+        "vote_average": 8.194,
+        "vote_count": 26980
+      }
+order: 1000

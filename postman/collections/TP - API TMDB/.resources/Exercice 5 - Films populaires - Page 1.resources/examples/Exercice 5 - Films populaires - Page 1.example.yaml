@@ -1,0 +1,451 @@
+$kind: http-example
+request:
+  url: "{{base_url}}/movie/popular?api_key={{api_key}}&language=fr-FR&page=1"
+  method: GET
+  queryParams:
+    api_key: "{{api_key}}"
+    language: fr-FR
+    page: "1"
+response:
+  statusCode: 200
+  statusText: ""
+  headers:
+    :status: "200"
+    content-type: application/json;charset=utf-8
+    date: Thu, 10 Dec 2026 13:43:05 GMT
+    cache-control: public, max-age=10993
+    content-encoding: gzip
+    server: openresty
+    x-gateway-cache-status: HIT
+    etag: W/"730234f50b39d24b7c90026e5067854358e8aed63303d5e34e3e5ba7ee6f90a6"
+    x-az: us-east-1c
+    x-task-id: 0ad28dce470442a087618624f7c5d450
+    x-cache: Miss from cloudfront
+    via: 1.1 4e9cfc33d03b9bbd36635494ef4a282a.cloudfront.net (CloudFront)
+    x-amz-cf-pop: CDG54-P2
+    alt-svc: h3=":443"; ma=86400
+    x-amz-cf-id: ESqT6l9MZmpHqxKEEKJDQlMPZR20X7JOGSBEv_OU9yNm9q9vZ2q1YA==
+    vary: Origin
+  body:
+    type: json
+    content: |-
+      {
+        "page": 1,
+        "results": [
+          {
+            "adult": false,
+            "backdrop_path": "/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+            "genre_ids": [
+              35
+            ],
+            "id": 1301248,
+            "title": "2 Aile Arasında",
+            "original_language": "tr",
+            "original_title": "2 Aile Arasında",
+            "overview": "Des années après s’être rencontrées pour la première fois dans le tumulte d’un mariage, deux familles se retrouvent de nouveau au cœur du chaos.",
+            "popularity": 386.8582,
+            "poster_path": "/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
+            "release_date": "2026-12-03",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.9,
+            "vote_count": 8
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+            "genre_ids": [
+              878,
+              28,
+              12
+            ],
+            "id": 1003596,
+            "title": "Avengers : Doomsday",
+            "original_language": "en",
+            "original_title": "Avengers: Doomsday",
+            "overview": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
+            "popularity": 337.9797,
+            "poster_path": "/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
+            "release_date": "2026-12-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 0,
+            "vote_count": 0
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
+            "genre_ids": [
+              12,
+              28,
+              14
+            ],
+            "id": 1368337,
+            "title": "L'Odyssée",
+            "original_language": "en",
+            "original_title": "The Odyssey",
+            "overview": "Ulysse, roi d'Ithaque, entreprend un périple périlleux pour regagner son royaume après la guerre de Troie. Alors qu'ils traversent la Méditerranée avec ses soldats, ils se retrouvent bientôt à lutter non seulement contre les éléments, mais aussi contre une multitude d'obstacles mortels et de créatures mythiques.",
+            "popularity": 254.5798,
+            "poster_path": "/e0WY2Y5ED4KvAY1QXdroyMDHVwu.jpg",
+            "release_date": "2026-07-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8,
+            "vote_count": 5940
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+            "genre_ids": [
+              27,
+              53,
+              878
+            ],
+            "id": 1400940,
+            "title": "Clayface",
+            "original_language": "en",
+            "original_title": "Clayface",
+            "overview": "L'ascension fulgurante de Matt Hagen, de gamin des rues de Gotham à star hollywoodienne, est brutalement interrompue lorsqu'un baron du crime le laisse atrocement défiguré. Abandonné de tous et n'ayant plus rien à perdre, Matt se tourne vers un traitement expérimental qui lui rend miraculeusement son apparence... mais altère profondément sa perception de la réalité. Il sombre alors dans une spirale destructrice, consumé par un irrépressible désir de vengeance.",
+            "popularity": 237.1025,
+            "poster_path": "/87MCmGEJHWg8cc1Ha0rUeEybBWG.jpg",
+            "release_date": "2026-10-19",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.701,
+            "vote_count": 885
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/vrc2qeRHFI4MHQ9AdiBjZtNLdxj.jpg",
+            "genre_ids": [
+              28,
+              36,
+              18,
+              10752
+            ],
+            "id": 1481600,
+            "title": "Opération Kaboul",
+            "original_language": "hu",
+            "original_title": "Sárkányok Kabul felett",
+            "overview": "En Afghanistan, une unité de l'armée hongroise fait tout son possible pour sortir ses compatriotes du pays. Tout en tentant d'évacuer des centaines de personnes d'une ville déchirée par la guerre, le lieutenant Bálint veut aussi libérer Eszter, la femme qu'il aimait jadis. Il se lance alors dans une opération difficile...",
+            "popularity": 227.3595,
+            "poster_path": "/fc1pO3Gh5CoW3fP0vjZgYfoPGT9.jpg",
+            "release_date": "2025-11-20",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.6,
+            "vote_count": 9
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+            "genre_ids": [
+              878,
+              28,
+              12
+            ],
+            "id": 969681,
+            "title": "Spider-Man : Brand New Day",
+            "original_language": "en",
+            "original_title": "Spider-Man: Brand New Day",
+            "overview": "Quatre ans se sont écoulés, Peter, désormais adulte, vit seul, s'est volontairement effacé de la vie et des souvenirs de ses proches. Luttant contre le crime dans un New York qui ne le reconnaît plus, il se consacre entièrement à la protection de la ville - un Spider-Man à plein temps - mais à mesure que les responsabilités s'intensifient, la pression provoque une transformation physique surprenante qui menace son existence, tandis qu'une étrange nouvelle vague de crimes donne naissance à l'une des menaces les plus redoutables qu'il ait jamais affrontées.",
+            "popularity": 217.2887,
+            "poster_path": "/6OEtkkzoyusZDm2uMJojlWZSLR9.jpg",
+            "release_date": "2026-07-29",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.433,
+            "vote_count": 7485
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+            "genre_ids": [
+              878,
+              28,
+              12
+            ],
+            "id": 1300968,
+            "title": "Hunger Games : Lever de soleil sur la moisson",
+            "original_language": "en",
+            "original_title": "The Hunger Games: Sunrise on the Reaping",
+            "overview": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais.",
+            "popularity": 191.4983,
+            "poster_path": "/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg",
+            "release_date": "2026-11-18",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.6,
+            "vote_count": 653
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+            "genre_ids": [
+              35,
+              10749,
+              80,
+              28
+            ],
+            "id": 1402181,
+            "title": "Scene",
+            "original_language": "ta",
+            "original_title": "சீன்",
+            "overview": "un policier excentrique et son équipe atypique, dont le quotidien prend un tournant inattendu lorsqu’ils se voient confier une nouvelle mission.",
+            "popularity": 168.1956,
+            "poster_path": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+            "release_date": "2026-11-05",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.744,
+            "vote_count": 39
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+            "genre_ids": [
+              10751,
+              35,
+              28,
+              14
+            ],
+            "id": 1137888,
+            "title": "L'Homme à la hotte",
+            "original_language": "en",
+            "original_title": "The Man with the Bag",
+            "overview": "Lorsqu'une elfe rancunière vole la hotte magique du Père Noël à l'approche du réveillon, Noël est menacé. Pour la récupérer sans enfreindre ses propres règles, le Père Noël fait appel à Vance, un voleur figurant sur sa « liste des vilains ». Vance réunit une équipe de marginaux et sa fille pour monter un braquage afin de sauver les fêtes.",
+            "popularity": 163.6186,
+            "poster_path": "/uUiuSLdVS6gLohVdQbdJaUGsmuT.jpg",
+            "release_date": "2026-12-02",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.5,
+            "vote_count": 292
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+            "genre_ids": [
+              53
+            ],
+            "id": 1255833,
+            "title": "Englouti",
+            "original_language": "en",
+            "original_title": "Whalefall",
+            "overview": "Au large de la côte californienne, Jay Gardiner part à la recherche de la dépouille de son père récemment disparu. Alors qu'il sonde les fonds marins, le jeune plongeur se retrouve soudainement avalé par un énorme cachalot. Piégé dans l'estomac de l'animal, il ne lui reste plus qu'une heure d'oxygène. Tandis que le compte à rebours est lancé, Jay prend conscience que les leçons de vie durement transmises par son père pourraient bien être la clé de sa survie.",
+            "popularity": 101.9636,
+            "poster_path": "/oHTsnadFChkOPfp86qneV4ZpcEM.jpg",
+            "release_date": "2026-10-14",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.209,
+            "vote_count": 443
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
+            "genre_ids": [
+              28,
+              14
+            ],
+            "id": 1153576,
+            "title": "Street Fighter",
+            "original_language": "en",
+            "original_title": "Street Fighter",
+            "overview": "En 1993, Ryu et Ken Masters, deux Street Fighters autrefois inséparables, sont replongés dans l’arène lorsque la mystérieuse Chun-Li les recrute pour le prochain World Warrior Tournament : un affrontement brutal où se mêlent poings, destin et fureur. Mais derrière cette battle royale se cache une conspiration mortelle qui les oblige à s’affronter, tout en faisant face aux démons de leur passé… Et s’ils échouent, c’est GAME OVER.",
+            "popularity": 104.7562,
+            "poster_path": "/k53HHxQ4rQG0dME6nsofii3QNS7.jpg",
+            "release_date": "2026-10-13",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.465,
+            "vote_count": 622
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+            "genre_ids": [
+              878,
+              12
+            ],
+            "id": 1170608,
+            "title": "Dune : Troisième partie",
+            "original_language": "en",
+            "original_title": "Dune: Part Three",
+            "overview": "L'empereur Paul Atraides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+            "popularity": 116.9149,
+            "poster_path": "/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
+            "release_date": "2026-12-15",
+            "softcore": false,
+            "video": false,
+            "vote_average": 4.7,
+            "vote_count": 6
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+            "genre_ids": [
+              35,
+              10751
+            ],
+            "id": 771,
+            "title": "Maman, j'ai raté l'avion !",
+            "original_language": "en",
+            "original_title": "Home Alone",
+            "overview": "La famille McCallister a décidé de passer les fêtes de Noël à Paris. Seulement Kate et Peter McCallister s'aperçoivent dans l'avion qu'il leur manque le plus jeune de leurs enfants, Kevin, âgé de 9 ans. D'abord désespéré, Kevin reprend vite les choses en main et s'organise pour vivre le mieux possible. Quand deux cambrioleurs choisissent sa maison pour commettre leurs méfaits.",
+            "popularity": 108.0867,
+            "poster_path": "/7hvfmQ5zgwoxZZOHQ9uGMdIk43t.jpg",
+            "release_date": "1990-11-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 7.477,
+            "vote_count": 13262
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+            "genre_ids": [
+              16,
+              12,
+              14
+            ],
+            "id": 791523,
+            "title": "Wildwood : La prophétie de la forêt",
+            "original_language": "en",
+            "original_title": "Wildwood",
+            "overview": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.",
+            "popularity": 106.7207,
+            "poster_path": "/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg",
+            "release_date": "2026-10-22",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.332,
+            "vote_count": 386
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/mX6cdV5VOddthRJGmpengU9Wsjo.jpg",
+            "genre_ids": [
+              27,
+              14
+            ],
+            "id": 1741617,
+            "title": "Hansel & Gretel's Halloween",
+            "original_language": "en",
+            "original_title": "Hansel & Gretel's Halloween",
+            "overview": "",
+            "popularity": 94.8921,
+            "poster_path": "/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg",
+            "release_date": "2026-08-01",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.65,
+            "vote_count": 10
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+            "genre_ids": [
+              99
+            ],
+            "id": 1765072,
+            "title": "You Can See Everything",
+            "original_language": "en",
+            "original_title": "You Can See Everything",
+            "overview": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite une équipe à filmer son quotidien.Mais ce qui devait être le portrait intime d’une figure aussi énigmatique que controversée se transforme en une odyssée vertigineuse de trois ans, où les frontières entre vérité, illusion et manipulation se brouillent dangereusement. Avec YOU CAN SEE EVERYTHING, Nathan Fielder et Lance Oppenheim repoussent les frontières du cinéma et nous entraînent dans une expérience aussi troublante qu’imprévisible",
+            "popularity": 91.0473,
+            "poster_path": "/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg",
+            "release_date": "2026-10-16",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.321,
+            "vote_count": 475
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
+            "genre_ids": [
+              35,
+              18
+            ],
+            "id": 1379537,
+            "title": "The Gallerist",
+            "original_language": "en",
+            "original_title": "The Gallerist",
+            "overview": "Une galeriste désespérée est prête à tout pour relancer sa carrière, allant jusqu’à faire passer un cadavre pour une œuvre d’art contemporaine lors d’Art Basel à Miami...",
+            "popularity": 84.0762,
+            "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+            "release_date": "2026-12-04",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.1,
+            "vote_count": 85
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+            "genre_ids": [
+              28,
+              80,
+              53
+            ],
+            "id": 1437511,
+            "title": "Comment braquer une banque",
+            "original_language": "en",
+            "original_title": "How to Rob a Bank",
+            "overview": "Une bande de braqueurs adeptes des réseaux sociaux diffuse ses vols de banque en ligne et devient rapidement virale. Mais leur popularité grandissante attire l'attention d'un agent du FBI expérimenté et d'une brillante experte en informatique. Alors que les autorités se rapprochent de leur piste, le groupe prépare son coup le plus ambitieux, quitte à tout risquer.",
+            "popularity": 122.9274,
+            "poster_path": "/bAwHJo5V51jjvvO0EUlqlcllSFG.jpg",
+            "release_date": "2026-11-10",
+            "softcore": false,
+            "video": false,
+            "vote_average": 6.401,
+            "vote_count": 126
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/3xuYPJ9y8lYc7W0J5x5Np1rCrmM.jpg",
+            "genre_ids": [
+              28,
+              18,
+              80,
+              35
+            ],
+            "id": 1653298,
+            "title": "ประเสริฐ",
+            "original_language": "th",
+            "original_title": "ประเสริฐ",
+            "overview": "",
+            "popularity": 82.243,
+            "poster_path": "/3fBaPL34Ny8ajcA4UESrg670hgB.jpg",
+            "release_date": "2026-11-26",
+            "softcore": false,
+            "video": false,
+            "vote_average": 0,
+            "vote_count": 0
+          },
+          {
+            "adult": false,
+            "backdrop_path": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+            "genre_ids": [
+              878,
+              12
+            ],
+            "id": 693134,
+            "title": "Dune : Deuxième partie",
+            "original_language": "en",
+            "original_title": "Dune: Part Two",
+            "overview": "Le voyage mythique de Paul Atreides qui s'allie à Chani et aux Fremen dans sa quête de vengeance envers les conspirateurs qui ont anéanti sa famille. Devant choisir entre l'amour de sa vie et le destin de l'univers, il fera tout pour éviter un terrible futur que lui seul peut prédire.",
+            "popularity": 82.2914,
+            "poster_path": "/iRNbRAIGQQr5diGnjpwJFm0dgt4.jpg",
+            "release_date": "2024-02-27",
+            "softcore": false,
+            "video": false,
+            "vote_average": 8.147,
+            "vote_count": 9208
+          }
+        ],
+        "total_pages": 1001,
+        "total_results": 20001
+      }
+order: 1000

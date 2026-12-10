@@ -1,0 +1,38 @@
+$kind: http-request
+description: |-
+  ## Exercice 4 : Découvrir la filmographie d'un acteur
+
+  **Objectif :** récupérer la filmographie de Leonardo DiCaprio à partir de son identifiant TMDB.
+
+  **Méthode :** GET
+
+  **Endpoint :** `/person/6193/movie_credits`
+
+  **Paramètres :**
+
+  - person_id : 6193.
+      
+  - api_key : clé API TMDB.
+      
+  - language : fr-FR.
+      
+
+  **Résultat obtenu :**
+
+  - Format : JSON.
+      
+  - Tableau cast : 90 participations.
+      
+  - Tableau crew : 60 participations.
+      
+  - Identifiant de l'acteur : 6193.
+      
+
+  **Conclusion :** la requête permet de récupérer la filmographie de Leonardo DiCaprio, les identifiants des films, les personnages interprétés, les notes et les indices de popularité.
+url: "{{base_url}}/person/6193/movie_credits?api_key={{api_key}}&language=fr-FR"
+method: GET
+queryParams:
+  api_key: "{{api_key}}"
+  language: fr-FR
+examples: .resources/Exercice 4 - Filmographie d'un acteur.resources/examples
+order: 5000

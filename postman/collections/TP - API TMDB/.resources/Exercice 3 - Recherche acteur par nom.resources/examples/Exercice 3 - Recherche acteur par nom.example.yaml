@@ -1,0 +1,117 @@
+$kind: http-example
+request:
+  url: "{{base_url}}/search/person?api_key={{api_key}}&query=Leonardo%20DiCaprio&language=fr-FR"
+  method: GET
+  queryParams:
+    api_key: "{{api_key}}"
+    query: Leonardo%20DiCaprio
+    language: fr-FR
+response:
+  statusCode: 200
+  statusText: ""
+  headers:
+    :status: "200"
+    content-type: application/json;charset=utf-8
+    date: Thu, 10 Dec 2026 13:37:30 GMT
+    etag: W/"1ee9155ac017a87af708dd9091ed5908a0284e631dde3441702ac28ec207bfc6"
+    x-az: us-east-1b
+    server: openresty
+    x-gateway-cache-status: HIT
+    x-task-id: 5eae4b04cfcd48f591808583b760334f
+    cache-control: public, max-age=23731
+    content-encoding: gzip
+    x-cache: Hit from cloudfront
+    via: 1.1 ee49d7797f29b10f1d09e1b9d263b492.cloudfront.net (CloudFront)
+    x-amz-cf-pop: CDG54-P2
+    alt-svc: h3=":443"; ma=86400
+    x-amz-cf-id: nMEAbA_BKRZcYqdBWh_pXg_pyRy-zcq9XpO20QPObhNAWbwYOuG0HQ==
+    age: "35"
+    vary: Origin
+  body:
+    type: json
+    content: |-
+      {
+        "page": 1,
+        "results": [
+          {
+            "adult": false,
+            "gender": 2,
+            "id": 6193,
+            "known_for_department": "Acting",
+            "name": "Leonardo DiCaprio",
+            "original_name": "Leonardo DiCaprio",
+            "popularity": 8.6204,
+            "profile_path": "/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg",
+            "known_for": [
+              {
+                "adult": false,
+                "backdrop_path": "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+                "id": 27205,
+                "title": "Inception",
+                "original_title": "Inception",
+                "overview": "Dom Cobb est un voleur expérimenté, le meilleur dans l'art dangereux de l'extraction, voler les secrets les plus intimes enfouis au plus profond du subconscient durant une phase de rêve, lorsque l'esprit est le plus vulnérable. Les capacités de Cobb ont fait des envieux dans le monde tourmenté de l'espionnage industriel alors qu'il devient fugitif en perdant tout ce qu'il a un jour aimé. Une chance de se racheter lui est alors offerte. Une ultime mission grâce à laquelle il pourrait retrouver sa vie passée mais uniquement s'il parvient à accomplir l'impossible inception.",
+                "poster_path": "/aej3LRUga5rhgkmRP6XMFw3ejbl.jpg",
+                "media_type": "movie",
+                "original_language": "en",
+                "genre_ids": [
+                  28,
+                  878,
+                  80
+                ],
+                "popularity": 58.7796,
+                "release_date": "2010-07-15",
+                "softcore": false,
+                "video": false,
+                "vote_average": 8.373,
+                "vote_count": 40968
+              },
+              {
+                "adult": false,
+                "backdrop_path": "/sCzcYW9h55WcesOqA12cgEr9Exw.jpg",
+                "id": 597,
+                "title": "Titanic",
+                "original_title": "Titanic",
+                "overview": "Southampton, 10 avril 1912. Le paquebot le plus grand et le plus moderne du monde, réputé pour son insubmersibilité, le « Titanic », appareille pour son premier voyage. Quatre jours plus tard, il heurte un iceberg. À son bord, un artiste pauvre et une grande bourgeoise tombent amoureux.",
+                "poster_path": "/vpsvHLkoeKUjceIMeNSqCp3xEyY.jpg",
+                "media_type": "movie",
+                "original_language": "en",
+                "genre_ids": [
+                  18,
+                  10749
+                ],
+                "popularity": 37.4399,
+                "release_date": "1997-12-18",
+                "softcore": false,
+                "video": false,
+                "vote_average": 7.9,
+                "vote_count": 28231
+              },
+              {
+                "adult": false,
+                "backdrop_path": "/7Nwnmyzrtd0FkcRyPqmdzTPppQa.jpg",
+                "id": 106646,
+                "title": "Le Loup de Wall Street",
+                "original_title": "The Wolf of Wall Street",
+                "overview": "Sa licence de courtier en poche, et les narines déjà pleines de cocaïne, Jordan Belfort est prêt à conquérir Wall Street. Ce jour d'octobre, un krach, le plus important depuis 1929, vient piétiner ses rêves de grandeur. C'est finalement à Long Island qu'il échoue et qu'il monte sa propre affaire de courtage. Son créneau : le hors-cote. Sa méthode : l'arnaque. Son équipe : des vendeurs ou des petits trafiquants.",
+                "poster_path": "/dQIQZbJXn1pflQw3nwvXLJX0dHa.jpg",
+                "media_type": "movie",
+                "original_language": "en",
+                "genre_ids": [
+                  80,
+                  18,
+                  35
+                ],
+                "popularity": 29.677,
+                "release_date": "2013-12-25",
+                "softcore": false,
+                "video": false,
+                "vote_average": 8.027,
+                "vote_count": 27115
+              }
+            ]
+          }
+        ],
+        "total_pages": 1,
+        "total_results": 1
+      }
+order: 1000

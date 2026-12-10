@@ -1,0 +1,41 @@
+$kind: http-request
+description: |-
+  ## Exercice 1.2 : Recherche d’un film avec filtres multiples
+
+  **Objectif :** rechercher des films en appliquant plusieurs critères de filtrage.
+
+  **Méthode :** GET
+
+  **Endpoint :** `/discover/movie`
+
+  **Paramètres :**
+
+  - api_key : clé API TMDB.
+      
+  - primary_release_year : 2010.
+      
+  - vote_average.gte : 8.
+      
+  - vote_count.gte : 1000.
+      
+  - sort_by : vote_average.desc.
+      
+  - language : fr-FR.
+      
+
+  **Résultat attendu :** une liste de films sortis en 2010, ayant une note minimale de 8/10 et au moins 1 000 votes, classés par note décroissante.
+
+  **Format de réponse :** JSON.
+
+  **Code HTTP attendu :** 200 OK.
+url: "{{base_url}}/discover/movie?api_key={{api_key}}&primary_release_year=2010&vote_average.gte=8&vote_count.gte=1000&sort_by=vote_average.desc&language=fr-FR"
+method: GET
+queryParams:
+  api_key: "{{api_key}}"
+  primary_release_year: "2010"
+  vote_average.gte: "8"
+  vote_count.gte: "1000"
+  sort_by: vote_average.desc
+  language: fr-FR
+examples: .resources/Exercice 1.2 - Recherche avec filtres multiples.resources/examples
+order: 2000

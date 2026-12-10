@@ -1,0 +1,39 @@
+$kind: http-request
+description: |-
+  ## Exercice 3 : Rechercher un acteur par nom
+
+  **Objectif :** rechercher un acteur par son nom et récupérer son identifiant TMDB.
+
+  **Méthode :** GET
+
+  **Endpoint :** `/search/person`
+
+  **Paramètres :**
+
+  - api_key : clé API TMDB.
+      
+  - query : Leonardo DiCaprio.
+      
+  - language : fr-FR.
+      
+
+  **Résultat attendu :**
+
+  - Code HTTP : 200 OK.
+      
+  - Format : JSON.
+      
+  - Acteur : Leonardo DiCaprio.
+      
+  - ID TMDB : 6193.
+      
+
+  **Conclusion :** la requête permet de rechercher un acteur par son nom et de récupérer son identifiant unique pour consulter sa filmographie.s
+url: "{{base_url}}/search/person?api_key={{api_key}}&query=Leonardo%20DiCaprio&language=fr-FR"
+method: GET
+queryParams:
+  api_key: "{{api_key}}"
+  query: Leonardo%20DiCaprio
+  language: fr-FR
+examples: .resources/Exercice 3 - Recherche acteur par nom.resources/examples
+order: 4000

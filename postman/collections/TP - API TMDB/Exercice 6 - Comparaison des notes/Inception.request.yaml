@@ -1,0 +1,8 @@
+$kind: http-request
+url: "{{base_url}}/movie/27205?api_key={{api_key}}&language=fr-FR"
+method: GET
+queryParams:
+  api_key: "{{api_key}}"
+  language: fr-FR
+examples: .resources/Inception.resources/examples
+order: 1000

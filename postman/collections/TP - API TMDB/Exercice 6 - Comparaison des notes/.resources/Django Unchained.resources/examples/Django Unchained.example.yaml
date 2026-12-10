@@ -1,0 +1,106 @@
+$kind: http-example
+request:
+  url: "{{base_url}}/movie/68718?api_key={{api_key}}&language=fr-FR"
+  method: GET
+  queryParams:
+    api_key: "{{api_key}}"
+    language: fr-FR
+response:
+  statusCode: 200
+  statusText: ""
+  headers:
+    :status: "200"
+    content-type: application/json;charset=utf-8
+    date: Thu, 10 Dec 2026 13:48:47 GMT
+    content-encoding: gzip
+    x-az: us-east-1b
+    server: openresty
+    x-gateway-cache-status: HIT
+    etag: W/"5a27e6ffb9bb75fe10a036b8fb692757c2fb8770c3d9b7c4b9ab7231f61f1e15"
+    x-task-id: 5eae4b04cfcd48f591808583b760334f
+    cache-control: public, max-age=21699
+    x-cache: Hit from cloudfront
+    via: 1.1 58de458d35ecaeb7d5daad38180e1928.cloudfront.net (CloudFront)
+    x-amz-cf-pop: CDG54-P2
+    alt-svc: h3=":443"; ma=86400
+    x-amz-cf-id: EfR8ClIuM4hK5MZsf2OX7AcI4cTX3_7nPm42Px-b41LUN_DbjDtP4w==
+    age: "2"
+    vary: Origin
+  body:
+    type: json
+    content: |-
+      {
+        "adult": false,
+        "backdrop_path": "/2oZklIzUbvZXXzIFzv7Hi68d6xf.jpg",
+        "belongs_to_collection": null,
+        "budget": 100000000,
+        "genres": [
+          {
+            "id": 18,
+            "name": "Drame"
+          },
+          {
+            "id": 37,
+            "name": "Western"
+          }
+        ],
+        "homepage": "",
+        "id": 68718,
+        "imdb_id": "tt1853728",
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_title": "Django Unchained",
+        "overview": "Dans le sud des États‐Unis, deux ans avant la guerre de Sécession, le Dr King Schultz, un chasseur de primes allemand, fait l’acquisition de Django, un esclave qui peut l’aider à traquer les frères Brittle, les meurtriers qu’il recherche. Schultz promet à Django de lui rendre sa liberté lorsqu’il aura capturé les Brittle – morts ou vifs. Alors que les deux hommes pistent les dangereux criminels, Django n’oublie pas que son seul but est de retrouver Broomhilda, sa femme, dont il fut séparé à cause du commerce des esclaves… Lorsque Django et Schultz arrivent dans l’immense plantation du puissant Calvin Candie, ils éveillent les soupçons de Stephen, un esclave qui sert Candie et a toute sa confiance. Le moindre de leurs mouvements est désormais épié par une dangereuse organisation de plus en plus proche… Si Django et Schultz veulent espérer s’enfuir avec Broomhilda, ils vont devoir choisir entre l’indépendance et la solidarité, entre le sacrifice et la survie…",
+        "popularity": 24.486,
+        "poster_path": "/vRXUnWrXUgXRoX0BaEcuNMfyeQt.jpg",
+        "production_companies": [
+          {
+            "id": 308,
+            "logo_path": "/e8F3mQM7DkJ5SfYYDp8FYzPBOGX.png",
+            "name": "The Weinstein Company",
+            "origin_country": "US"
+          },
+          {
+            "id": 5,
+            "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+            "name": "Columbia Pictures",
+            "origin_country": "US"
+          }
+        ],
+        "production_countries": [
+          {
+            "iso_3166_1": "US",
+            "name": "United States"
+          }
+        ],
+        "release_date": "2012-12-25",
+        "revenue": 425368238,
+        "runtime": 165,
+        "softcore": false,
+        "spoken_languages": [
+          {
+            "english_name": "English",
+            "iso_639_1": "en",
+            "name": "English"
+          },
+          {
+            "english_name": "French",
+            "iso_639_1": "fr",
+            "name": "français"
+          },
+          {
+            "english_name": "German",
+            "iso_639_1": "de",
+            "name": "Deutsch"
+          }
+        ],
+        "status": "Released",
+        "tagline": "Ils ont pris sa liberté. Il va tout leur prendre.",
+        "title": "Django Unchained",
+        "video": false,
+        "vote_average": 8.194,
+        "vote_count": 29131
+      }
+order: 1000

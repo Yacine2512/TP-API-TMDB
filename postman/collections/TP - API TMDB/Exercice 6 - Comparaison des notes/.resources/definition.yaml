@@ -1,0 +1,47 @@
+$kind: collection
+description: |-
+  ## Exercice 6 : Comparaison des notes d'un acteur sur plusieurs films
+
+  **Objectif :** comparer les notes TMDB de plusieurs films de Leonardo DiCaprio et identifier les trois films les mieux notés.
+
+  **Acteur :** Leonardo DiCaprio.
+
+  **ID TMDB de l'acteur :** 6193.
+
+  **Méthode :** GET
+
+  **Endpoint :** `/movie/{movie_id}`
+
+  **Paramètres :**
+
+  - movie_id : identifiant du film.
+      
+  - api_key : clé API TMDB.
+      
+  - language : fr-FR.
+      
+
+  **Résultats obtenus :**
+
+  | Film | ID TMDB | Note TMDB | Popularité |
+  | --- | --- | --- | --- |
+  | Inception | 27205 | 8.373 | 58.7796 |
+  | Django Unchained | 68718 | 8.194 | 24.486 |
+  | Shutter Island | 11324 | 8.194 | 22.2537 |
+  | Titanic | 597 | 7.900 | 37.4399 |
+
+  **Réponse à la question :**
+
+  Les trois films les mieux notés parmi les quatre films sélectionnés sont :
+
+  - Inception : 8.373/10.
+      
+  - Django Unchained : 8.194/10.
+      
+  - Shutter Island : 8.194/10.
+      
+
+  Django Unchained et Shutter Island sont ex æquo.
+
+  **Conclusion :** l'utilisation de plusieurs requêtes GET permet de récupérer les détails de chaque film et de comparer leurs notes moyennes à partir du champ vote_average.
+order: 8000

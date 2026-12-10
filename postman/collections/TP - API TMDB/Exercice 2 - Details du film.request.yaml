@@ -1,0 +1,51 @@
+$kind: http-request
+description: |-
+  ## Exercice 2 : Obtenir les détails d'un film spécifique
+
+  **Objectif :** récupérer les informations détaillées d'un film à partir de son identifiant TMDB.
+
+  **Méthode :** GET
+
+  **Endpoint :** `/movie/27205`
+
+  **Paramètres :**
+
+  - api_key : clé API TMDB.
+      
+  - language : fr-FR.
+      
+  - append_to_response : credits.
+      
+
+  **Résultat obtenu :**
+
+  - Format : JSON.
+      
+  - Film : Inception.
+      
+  - ID TMDB : 27205.
+      
+  - ID IMDb : tt1375666.
+      
+  - Date de sortie : 15/07/2010.
+      
+  - Durée : 148 minutes.
+      
+  - Note moyenne TMDB : 8.373/10.
+      
+  - Nombre de votes : 40968.
+      
+  - Popularité : 58.7796.
+      
+  - Acteur principal : Leonardo DiCaprio.
+      
+
+  **Conclusion :** la requête permet de récupérer les informations détaillées du film Inception. Le paramètre append_to_response permet également de récupérer la liste des acteurs et de l'équipe de production.
+url: "{{base_url}}/movie/27205?api_key={{api_key}}&language=fr-FR&append_to_response=credits"
+method: GET
+queryParams:
+  api_key: "{{api_key}}"
+  language: fr-FR
+  append_to_response: credits
+examples: .resources/Exercice 2 - Details du film.resources/examples
+order: 3000

@@ -1,0 +1,39 @@
+$kind: http-request
+description: |-
+  ## Exercice 1.1 : Recherche d’un film par titre
+
+  **Objectif :** rechercher un film par son titre.
+
+  **Méthode :** GET
+
+  **Endpoint :** /search/movie
+
+  **Paramètres :**
+
+  - api_key : clé API TMDB.
+      
+  - query : Inception.
+      
+  - language : fr-FR.
+      
+
+  **Résultat obtenu :**
+
+  - Code HTTP : 200 OK.
+      
+  - Format : JSON.
+      
+  - Film : Inception.
+      
+  - ID TMDB : 27205.
+      
+
+  **Conclusion :** la recherche du film a été effectuée avec succès.
+url: "{{base_url}}/search/movie?api_key={{api_key}}&query=Inception&language=fr-FR"
+method: GET
+queryParams:
+  api_key: "{{api_key}}"
+  query: Inception
+  language: fr-FR
+examples: .resources/Exercice 1.1 - Recherche film par titre.resources/examples
+order: 1000
