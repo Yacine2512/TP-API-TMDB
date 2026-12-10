@@ -29,9 +29,8 @@ Découvrir l'utilisation d'une API REST avec Postman
 Créer un environnement Postman avec les variables :
 
 - base_url : https://api.themoviedb.org/3
-- api_key : votre propre clé API TMDB
+- api_key : 
 
-La clé API personnelle n'est pas incluse dans ce dépôt.
 
 ## Résultats de l'exercice 6
 
